@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bilibili 极速知识入库"
+  short_description: "按 BV 秒级复用；新视频快速提取、成文、索引并计时"
+  default_prompt: "Use $bilibili-content-ingest to run the fixed fast workflow for this Bilibili link, reuse an existing BV result when possible, otherwise archive the transcript, complete the generated draft, and finalize one traceable knowledge-base entry with stage timings."

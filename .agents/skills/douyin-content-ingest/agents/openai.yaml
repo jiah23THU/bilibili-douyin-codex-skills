@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音匿名极速入库"
+  short_description: "无登录、无浏览器地极速提取、转写、入库并记录耗时"
+  default_prompt: "Use $douyin-content-ingest to process this Douyin URL, share text, or work ID through the anonymous no-login/no-browser fast path, add or refresh a traceable knowledge note, and report stage timings plus ASR/note reuse status."
